@@ -9,8 +9,8 @@
 - Exports the redacted image via clipboard copy or PNG download
 
 ## Pricing
-- Starter: 3 screenshots per day, all redaction styles included
-- Pro: $1.99/month, $11.99/year, or $88 lifetime — unlimited screenshots per day
+- Basic: 3 screenshots per day, all redaction styles included
+- Premium: $1.99/month, $11.99/year, or $88 lifetime — unlimited screenshots per day
 
 ## Privacy
 All screenshot processing happens locally in the browser using the Canvas API. No images, page content, or personal data are collected or transmitted. The only network calls are to ExtensionPay/Stripe for subscription verification and payment.
